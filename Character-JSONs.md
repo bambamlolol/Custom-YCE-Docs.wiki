@@ -1,4 +1,4 @@
-# Characters are often formatted in a json, heres all the variables used in jsons to load characters:
+Characters are often formatted in a json, heres all the variables used in jsons to load characters:
 
 ## anims
 ### name
