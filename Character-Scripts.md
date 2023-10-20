@@ -15,11 +15,11 @@ called every frame
 ## dance()
 Called whenever the character dances (aka plays idle anim)
 ## onAnim(AnimName, Force, Reversed, Frame)
-Called when an animation is played
-AnimName - Animation name
-Force - If the animation is forced
-Reversed - Whether the animation plays in reverse
-Frame - Specific frame the animation starts on
+Called when an animation is played\n
+AnimName - Animation name\n
+Force - If the animation is forced\n
+Reversed - Whether the animation plays in reverse\n
+Frame - Specific frame the animation starts on\n
 # Variables
 ## curCharacter - current character used ("bf", "pico", etc)
 ## character - Character itself
