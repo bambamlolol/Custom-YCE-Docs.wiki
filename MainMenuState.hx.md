@@ -20,13 +20,13 @@ When ToolBox button is loaded (and only work if developer mode is on)
 
 ### HOW TO ADD NEW BUTTONS
 Theres 2 ways to do this
-### Scripted Method
+## Scripted Method
 This methods probably the easiest, as it only requires a script
 `optionShit.add('button name', function() {
 	//your function here
 }, Paths.getSparrowAtlas('image_file_and_xml'), 'button name unselected', 'button name selected');`
 
-### Json Method
+## Json Method
 This one requires a json (obviously) so im gonna put a basic one here
 (This goes in modFolder/data/mainMenu.json)
 `{
