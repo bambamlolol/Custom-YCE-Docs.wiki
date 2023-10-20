@@ -1,3 +1,4 @@
+Script goes in yourMod/data/titlescreen.hx
 ## TitleState.hx
 ### create()
 Called on the state when it loads
